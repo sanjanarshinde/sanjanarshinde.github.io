@@ -2,7 +2,7 @@
 
 ### Data Analyst | Business Analyst
 
-I'm a data analyst who turn's raw data into clear insights.
+I'm a data analyst who turns raw data into clear insights.
 
 I keep building new projects and sharpening my skills in Excel, SQL, Power BI, Python, pandas, NumPy and Gen AI tools. 
 
