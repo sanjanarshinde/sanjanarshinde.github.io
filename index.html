@@ -3,157 +3,246 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sanjana R. Shinde | HR &amp; Talent Acquisition</title>
-<meta name="description" content="Portfolio of Sanjana R. Shinde, HR and Talent Acquisition professional in Bengaluru.">
+<title>Sanjana R. Shinde | Data Analyst &amp; Business Analyst</title>
+<meta name="description" content="Portfolio of Sanjana R. Shinde, data analyst and business analyst in Bengaluru. Excel, SQL, Power BI and Python projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f5f7;--paper:#fff;--ink:#14222e;--muted:#52616e;--line:#d5dde3;--accent:#0e6b6b;--accent-d:#0a4f4f;--tint:#e3f0ef}
-*{box-sizing:border-box}
+:root{
+  --paper:#F2F5F7; --surface:#FFFFFF; --ink:#13213B; --muted:#4D5B73;
+  --teal:#0E7A6B; --teal-dark:#0A5C51; --gold:#F2B134; --line:#D5DCE4;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "Source Sans 3",system-ui,sans-serif}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.12;margin:0}
-a{color:var(--accent)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px}
+a{color:var(--teal-dark)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-header{background:var(--paper);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
-.brand{font:700 1.15rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
-nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-weight:500}
-nav a:hover{color:var(--accent)}
-.hero{padding:80px 0 64px}
-.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;letter-spacing:-.02em;max-width:15em}
-.hero p{font-size:1.2rem;color:var(--muted);max-width:36em;margin:22px 0 30px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 22px;border-radius:8px;border:2px solid var(--accent);font-weight:600;text-decoration:none;color:var(--accent)}
-.btn.primary{background:var(--accent);color:#fff}
-.btn:hover{background:var(--accent-d);border-color:var(--accent-d);color:#fff}
-section{padding:56px 0;border-top:1px solid var(--line)}
-section h2{font-size:2rem;margin-bottom:24px}
-.two{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
-.facts{margin:0;padding:0;list-style:none}
-.facts li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
-.facts span{color:var(--muted)}
-.facts b{font-weight:600;text-align:right}
-.job{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:8px;padding:28px}
-.job h3{font-size:1.4rem}
-.job .meta{color:var(--muted);margin:4px 0 16px}
-.job ul{margin:0;padding-left:20px}
-.job li{margin-bottom:8px;max-width:62ch}
-.flow{display:grid;gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--paper)}
-.flow .row{display:grid;grid-template-columns:repeat(5,1fr)}
-.flow .row div{padding:16px 14px;border-right:1px solid var(--line);font-weight:500}
-.flow .row div:last-child{border-right:0}
-.flow .head{background:var(--tint);font:600 .95rem "Bricolage Grotesque",sans-serif}
-.flow .label{grid-column:1/-1;padding:10px 14px;background:var(--ink);color:#fff;font-weight:600}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.cols h3{font-size:1.15rem;margin-bottom:10px}
-.cols ul{margin:0;padding-left:18px}
-.cols li{margin-bottom:4px}
-.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}
-.proj a{display:block;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600}
-.proj a small{display:block;font-weight:400;color:var(--muted)}
-.proj a:hover{border-color:var(--accent)}
-.contact p{max-width:34em}
-.contact .facts{max-width:520px;margin-top:16px}
-footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
-@media(max-width:760px){.two,.cols,.proj{grid-template-columns:1fr}.flow .row{grid-template-columns:1fr}.flow .row div{border-right:0;border-bottom:1px solid var(--line)}nav a{margin:0 16px 0 0}}
+header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 24px;max-width:1040px;margin:0 auto;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:700;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
+.nav ul a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
+.nav ul a:hover{color:var(--ink)}
+
+.hero{padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,5.6vw,4rem);line-height:1.05;letter-spacing:-.02em}
+.role{margin-top:18px;font-family:var(--display);font-weight:500;font-size:1.3rem;color:var(--teal-dark)}
+.lede{margin-top:18px;max-width:56ch;color:var(--muted);font-size:1.08rem}
+.actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:600;text-decoration:none;font-size:.98rem}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:var(--teal-dark)}
+.btn.ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+
+/* the one memorable element: the analysis workflow */
+.flow{list-style:none;border-left:3px solid var(--ink);padding-left:0}
+.flow li{position:relative;padding:14px 0 14px 28px}
+.flow li::before{content:"";position:absolute;left:-9px;top:22px;width:15px;height:15px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.flow li:last-child::before{background:var(--gold)}
+.flow b{display:block;font-family:var(--display);font-size:1.15rem}
+.flow span{color:var(--muted);font-size:.95rem}
+
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-size:2rem;letter-spacing:-.01em;margin-bottom:26px}
+h3{font-family:var(--display);font-size:1.3rem}
+.about{display:grid;grid-template-columns:1.4fr .6fr;gap:48px}
+.about p+p{margin-top:14px}
+.facts{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px;align-self:start}
+.facts dt{font-weight:600;font-size:.9rem;color:var(--muted)}
+.facts dd{margin-bottom:12px}
+.facts dd:last-child{margin-bottom:0}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px}
+.skill.lead{border-top:4px solid var(--teal)}
+.skill h3{font-size:1.1rem;margin-bottom:8px}
+.skill ul{list-style:none;color:var(--muted);font-size:.96rem}
+.skill li{padding:2px 0}
+
+.proj{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.tool{font-family:var(--display);font-size:1.6rem;font-weight:700;color:var(--teal-dark)}
+.proj p{color:var(--muted);margin:6px 0 10px;max-width:62ch}
+.proj .tags{font-size:.9rem;font-weight:500}
+
+.job{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px}
+.job .where{color:var(--muted);margin:2px 0 14px}
+.job ul{padding-left:20px}
+.job li{margin-bottom:8px}
+.edu{margin-top:22px}
+.edu p{color:var(--muted)}
+
+.contact p{max-width:56ch;color:var(--muted);margin-bottom:22px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+
+@media (max-width:780px){
+  .hero .wrap,.about{grid-template-columns:1fr;gap:36px}
+  .proj{grid-template-columns:1fr;gap:6px}
+  .hero{padding-top:44px}
+}
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
+  <nav class="nav" aria-label="Main">
     <a class="brand" href="#top">Sanjana R. Shinde</a>
-    <nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-  </div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#role">Role</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 </header>
 
 <main id="top">
-<div class="wrap">
   <div class="hero">
-    <h1>I connect people, teams and opportunities.</h1>
-    <p>I'm Sanjana, an HR and Talent Acquisition professional experienced in handling complaints, stakeholder coordination and escalation management.</p>
-    <div class="btns">
-      <a class="btn primary" href="https://www.linkedin.com/in/sanjana-r-shinde-341785326">Connect on LinkedIn</a>
+    <div class="wrap">
+      <div>
+        <h1>I turn raw data into decisions.</h1>
+        <p class="role">Data Analyst and Business Analyst</p>
+        <p class="lede">I clean, analyse and report data using tools such as Excel, SQL, Power BI and Python, along with Gen AI tools to make my work even more accurate. I started in complaint management at Shriram Finance, where I handled customer complaints, worked closely with teams and learned to communicate clearly and follow every case through to resolution.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View my projects</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/sanjana-r-shinde-341785326">Connect on LinkedIn</a>
+        </div>
+      </div>
+      <ol class="flow" aria-label="How I work with data">
+        <li><b>Excel</b><span>Clean data, pivot tables, dashboards</span></li>
+        <li><b>SQL</b><span>Query and aggregate in PostgreSQL</span></li>
+        <li><b>Python</b><span>Wrangle and visualise with pandas</span></li>
+        <li><b>Power BI</b><span>Interactive reports for decision makers</span></li>
+      </ol>
     </div>
   </div>
 
   <section id="about">
-    <h2>About me</h2>
-    <div class="two">
+    <div class="wrap about">
       <div>
-        <p>I am a data analyst with a strong interest in HR and Talent Acquisition. At Shriram Finance, I worked in the Grievance Department, where I analysed the daily MIS file, prepared MIS reports for zonal teams and tracked complaint resolution. I also coordinated with zonal teams, branch leaders and head office and managed escalations.</p>
-        <p>I combine MIS reporting and data skills in Excel, SQL and Power BI with strong stakeholder communication and follow-up. I aim to apply this in HR and Talent Acquisition, supporting hiring trackers, recruitment reports and data-driven hiring decisions.</p>
+        <h2>About me</h2>
+        <p>I am a data analyst building a portfolio across Excel, SQL, Power BI and Python. I completed the Data Analytics and Business Analytics program at SkilloVilla, and I turned each module into hands-on projects on GitHub.</p>
+        <p>Before moving into analytics I worked at Shriram Finance, where I handled customer complaints, prepared reports on them and shared them with team members. I followed up with the teams, guided them when needed and kept records so cases were resolved on time. That taught me to communicate clearly, work with different teams and see a task through to the end, which I now bring to data analyst work.</p>
+        <p>I am looking for Data Analyst and Business Analyst roles where I can keep learning and put these skills to work.</p>
       </div>
-      <ul class="facts">
-        <li><span>Focus</span><b>Data Analytics, MIS Reporting, HR &amp; Talent Acquisition</b></li>
-        <li><span>Location</span><b>Bengaluru, India</b></li>
-        <li><span>Languages</span><b>English, Hindi, Kannada, Telugu</b></li>
-        <li><span>Tools</span><b>Excel, Outlook, SQL, Power BI, Gen AI</b></li>
-      </ul>
+      <dl class="facts">
+        <dt>Focus</dt><dd>Data analytics, business analytics, MIS reporting</dd>
+        <dt>Location</dt><dd>Bengaluru, India</dd>
+        <dt>Languages</dt><dd>English, Hindi, Kannada, Telugu</dd>
+        <dt>Education</dt><dd>B.Sc.</dd>
+      </dl>
     </div>
   </section>
 
-  <section id="experience">
-    <h2>Experience</h2>
-    <div class="job">
-      <h3>Junior Executive, Grievance Department</h3>
-      <div class="meta">Shriram Finance Limited, Bengaluru</div>
-      <ul>
-        <li>Managed resolution of 100&ndash;200 customer complaints daily across 7 geographical zones, with about 80% resolved on the same day.</li>
-        <li>Coordinated with zonal, regional and branch teams and followed up until each case was closed within timelines.</li>
-        <li>Analysed the daily MIS file in Excel and shared daily complaint reports with zonal teams.</li>
-        <li>Escalated major cases to the manager and head office, collecting and submitting the required documents.</li>
-        <li>Handled RBI complaints in coordination with the manager.</li>
-        <li>Maintained complaint records and case documents in Excel and Word.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="workflow">
-    <h2>From complaints to candidates</h2>
-    <p>The way I handled complaints maps directly to the hiring process.</p>
-    <div class="flow">
-      <div class="label">What I did at Shriram Finance</div>
-      <div class="row head"><div>Receive the case</div><div>Coordinate with teams</div><div>Follow up</div><div>Escalate when stuck</div><div>Close and record</div></div>
-      <div class="label">How it applies to hiring</div>
-      <div class="row"><div>Understand the requirement</div><div>Work with hiring managers</div><div>Keep candidates updated</div><div>Resolve delays and offers</div><div>Update trackers and reports</div></div>
+  <section id="role">
+    <div class="wrap">
+      <h2>What a data analyst takes responsibility for</h2>
+      <div class="skills">
+        <div class="skill lead"><h3>Collect and clean data</h3><ul><li>Pull data from files and databases</li><li>Fix duplicates, gaps and errors</li><li>Check the data before using it</li></ul></div>
+        <div class="skill lead"><h3>Analyse and find patterns</h3><ul><li>Answer business questions with SQL, Excel and Python</li><li>Spot trends, drivers and outliers</li><li>Back every finding with evidence</li></ul></div>
+        <div class="skill lead"><h3>Report and visualise</h3><ul><li>Build dashboards in Power BI and Excel</li><li>Present results in plain language</li><li>Keep reports accurate and on time</li></ul></div>
+        <div class="skill lead"><h3>Work with teams</h3><ul><li>Understand what each team needs</li><li>Share insights with stakeholders</li><li>Follow up so insights lead to action</li></ul></div>
+      </div>
+      <p style="margin-top:22px;max-width:64ch;color:var(--muted)">Data analysts work across industries such as finance, e-commerce and retail, supply chain, and HR and operations. The tools change from one industry to the next, but the responsibility stays the same: accurate data, clear analysis and reports that help people make decisions. I use Gen AI tools to speed up checks and make my work more accurate.</p>
     </div>
   </section>
 
   <section id="skills">
-    <h2>Skills</h2>
-    <div class="cols">
-      <div><h3>Recruitment</h3><ul><li>Candidate screening</li><li>Interview scheduling</li><li>Candidate follow-up</li><li>Onboarding coordination</li></ul></div>
-      <div><h3>People and process</h3><ul><li>Stakeholder management</li><li>Escalation handling</li><li>Turnaround time management</li><li>Record keeping</li></ul></div>
-      <div><h3>Tools and reporting</h3><ul><li>MS Excel, Outlook, Word</li><li>SQL and Power BI</li><li>Daily MIS reporting</li><li>Hiring trackers</li></ul></div>
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill lead"><h3>SQL</h3><ul><li>PostgreSQL, pgAdmin</li><li>Joins and aggregations</li><li>Business questions to queries</li></ul></div>
+        <div class="skill lead"><h3>Power BI</h3><ul><li>Data cleaning and modelling</li><li>Interactive dashboards</li><li>Report design</li></ul></div>
+        <div class="skill lead"><h3>Excel</h3><ul><li>Pivot tables and formulas</li><li>Dashboards</li><li>MIS reporting</li></ul></div>
+        <div class="skill lead"><h3>Python</h3><ul><li>pandas data cleaning</li><li>Charts and visualisation</li><li>Jupyter notebooks</li></ul></div>
+        <div class="skill"><h3>Business skills</h3><ul><li>Stakeholder communication</li><li>Requirement gathering</li><li>Reporting to deadlines</li></ul></div>
+        <div class="skill"><h3>Also</h3><ul><li>GitHub</li><li>Generative AI tools</li><li>Word, Outlook</li></ul></div>
+      </div>
     </div>
   </section>
 
   <section id="projects">
-    <h2>Data &amp; Analytics Projects</h2>
-    <p>I also build data projects. The same skills can be used for hiring dashboards and HR reports.</p>
-    <div class="proj">
-      <a href="https://github.com/sanjanarshinde">Excel projects<small>Dashboards, pivot tables and formulas</small></a>
-      <a href="https://github.com/sanjanarshinde">SQL projects<small>PostgreSQL analysis, including Amazon sales</small></a>
-      <a href="https://github.com/sanjanarshinde">Power BI projects<small>Interactive dashboards, including ShopNest</small></a>
-      <a href="https://github.com/sanjanarshinde">Python projects<small>Data cleaning and visualisation with pandas</small></a>
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="proj">
+        <div class="tool">SQL</div>
+        <div>
+          <h3>Amazon sales analysis</h3>
+          <p>PostgreSQL analysis of an Amazon sales dataset, written and run in pgAdmin to answer business questions on sales.</p>
+          <p class="tags">PostgreSQL, pgAdmin &nbsp;|&nbsp; <a href="https://github.com/sanjanarshinde/SQL-data-analytics-projects">View on GitHub</a></p>
+        </div>
+      </div>
+      <div class="proj">
+        <div class="tool">Power BI</div>
+        <div>
+          <h3>Amazon sales dashboard and ShopNest capstone</h3>
+          <p>An interactive Amazon sales report built on a cleaned dataset, and the ShopNest store capstone with a written project report.</p>
+          <p class="tags">Power BI, DAX &nbsp;|&nbsp; <a href="https://github.com/sanjanarshinde/powerbi-data-analytics-project">View on GitHub</a></p>
+        </div>
+      </div>
+      <div class="proj">
+        <div class="tool">Python</div>
+        <div>
+          <h3>Data cleaning and visualisation</h3>
+          <p>pandas projects including the Python Fundamentals capstone, which analyses project, employee and seniority data and presents the findings in charts.</p>
+          <p class="tags">Python, pandas, Jupyter &nbsp;|&nbsp; <a href="https://github.com/sanjanarshinde/python-data-analytics-projects">View on GitHub</a></p>
+        </div>
+      </div>
+      <div class="proj">
+        <div class="tool">Excel</div>
+        <div>
+          <h3>Excel data analysis portfolio</h3>
+          <p>Dashboards, pivot tables and formulas applied to finance, sales and operations datasets.</p>
+          <p class="tags">Excel &nbsp;|&nbsp; <a href="https://github.com/sanjanarshinde/excel-data-analysis-projects">View on GitHub</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="job">
+        <h3>Junior Executive, Grievance Department</h3>
+        <p class="where">Shriram Finance Limited, Bengaluru</p>
+        <ul>
+          <li>Handled customer complaints and worked to resolve them within timelines.</li>
+          <li>Prepared reports on cases and shared them with team members.</li>
+          <li>Followed up with teams to clear cases, and guided them when required.</li>
+          <li>Maintained accurate records of every case.</li>
+          <li>Built the communication, follow-up and record-keeping habits I now bring to data analyst work.</li>
+        </ul>
+      </div>
+      <div class="edu">
+        <h3>Education</h3>
+        <p>Kristu Jayanti University, B.Sc., 2019 to 2022</p>
+        <p>SkilloVilla, Data Analytics and Business Analytics with Gen AI, 2026</p>
+      </div>
     </div>
   </section>
 
   <section id="contact" class="contact">
-    <h2>Contact</h2>
-    <p>I'm open to HR Executive, HR Recruiter and Talent Acquisition Associate roles in Bengaluru.</p>
-    <ul class="facts">
-      <li><span>Email</span><b><a href="mailto:sanjanarshinde05@gmail.com">sanjanarshinde05@gmail.com</a></b></li>
-      <li><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/sanjana-r-shinde-341785326">Connect with me</a></b></li>
-      <li><span>GitHub</span><b><a href="https://github.com/sanjanarshinde">sanjanarshinde</a></b></li>
-    </ul>
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>I am open to Data Analyst and Business Analyst roles in Bengaluru. Email is the quickest way to reach me.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:sanjanarshinde05@gmail.com">sanjanarshinde05@gmail.com</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/sanjana-r-shinde-341785326">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/sanjanarshinde">GitHub</a>
+      </div>
+    </div>
   </section>
-</div>
 </main>
 
-<footer><div class="wrap">&copy; 2026 Sanjana R. Shinde</div></footer>
+<footer>
+  <div class="wrap">&copy; 2026 Sanjana R. Shinde</div>
+</footer>
 </body>
 </html>
